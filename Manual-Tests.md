@@ -64,183 +64,207 @@ manual_tests_output/Animation/OnUpdateSine/data.#line2.mp4
 
 is generated.
 
-# List of the Tests [Work in Progress]
+# List of the Tests
 
-## SemiLagrangian2Tests.
-  Boundary
-  Zalesak
+* SemiLagrangian2Tests.
+    * Boundary
+    * Zalesak
 
-## CubicSemiLagrangian2Tests.
-  Zalesak
+* CubicSemiLagrangian2Tests.
+    * Zalesak
 
-## AnimationTests.
-  OnUpdateSine
-  OnUpdateSineWithDecay
+* AnimationTests.
+    * OnUpdateSine
+    * OnUpdateSineWithDecay
 
-## ArrayUtilsTests.
-  ExtralateToRegion2
+* ArrayUtilsTests.
+    * ExtralateToRegion2
 
-## ScalarField3Tests.
-  Sample
-  Gradient
-  Laplacian
+* ScalarField3Tests.
+    * Sample
+    * Gradient
+    * Laplacian
 
-## VectorField3Tests.
-  Sample
-  Divergence
-  Curl
-  Sample2
+* VectorField3Tests.
+    * Sample
+    * Divergence
+    * Curl
+    * Sample2
 
-## FlipSolver2Tests.
-  Empty
-  SteadyState
-  DamBreaking
-  DamBreakingWithCollider
+* FlipSolver2Tests.
+    * Empty
+    * SteadyState
+    * DamBreaking
+    * DamBreakingWithCollider
 
-## FlipSolver3Tests.
-  WaterDrop
-  DamBreakingWithCollider
+* FlipSolver3Tests.
+    * WaterDrop
+    * DamBreakingWithCollider
 
-## FmmLevelSetSolver2Tests.
-  ReinitializeSmall
-  Reinitialize
-  Extrapolate
+* FmmLevelSetSolver2Tests.
+    * ReinitializeSmall
+    * Reinitialize
+    * Extrapolate
 
-## FmmLevelSetSolver3Tests.
-  ReinitializeSmall
-  ExtrapolateSmall
+* FmmLevelSetSolver3Tests.
+    * ReinitializeSmall
+    * ExtrapolateSmall
 
-## GridBlockedBoundaryConditionSolver2Tests.
-  ConstrainVelocitySmall
-  ConstrainVelocity
-  ConstrainVelocityWithFriction
+* GridBlockedBoundaryConditionSolver2Tests.
+    * ConstrainVelocitySmall
+    * ConstrainVelocity
+    * ConstrainVelocityWithFriction
 
-## GridFractionalBoundaryConditionSolver2Tests.
-  ConstrainVelocity
+* GridFractionalBoundaryConditionSolver2Tests.
+    * ConstrainVelocity
 
-## GridForwardEulerDiffusionSolver3Tests.
-  Solve
-  Unstable
+* GridForwardEulerDiffusionSolver3Tests.
+    * Solve
+    * Unstable
 
-## GridBackwardEulerDiffusionSolver2Tests.
-  Solve
+* GridBackwardEulerDiffusionSolver2Tests.
+    * Solve
 
-## GridBackwardEulerDiffusionSolver3Tests.
-  Solve
-  Stable
-  SolveWithBoundaryDirichlet
-  SolveWithBoundaryNeumann
+* GridBackwardEulerDiffusionSolver3Tests.
+    * Solve
+    * Stable
+    * SolveWithBoundaryDirichlet
+    * SolveWithBoundaryNeumann
 
-## GridFluidSolver2Tests.
-  ApplyBoundaryConditionWithPressure
-  ApplyBoundaryConditionWithVariationalPressure
-  ApplyBoundaryConditionWithPressureOpen
+* GridFluidSolver2Tests.
+    * ApplyBoundaryConditionWithPressure
+    * ApplyBoundaryConditionWithVariationalPressure
+    * ApplyBoundaryConditionWithPressureOpen
 
-## GridSmokeSolver2Tests.
-  Rising
-  RisingWithCollider
-  RisingWithColliderVariational
-  RisingWithColliderAndDiffusion
+* GridSmokeSolver2Tests.
+    * Rising
+    * RisingWithCollider
+    * RisingWithColliderVariational
+    * RisingWithColliderAndDiffusion
 
-## GridSmokeSolver3Tests.
-  Rising
-  RisingWithCollider
+* GridSmokeSolver3Tests.
+    * Rising
+    * RisingWithCollider
 
-## HelloFluidSimTests.
-  Run
+* HelloFluidSimTests.
+    * Run
 
-## LevelSetSolver2Tests.
-  Reinitialize
-  NoReinitialize
+* LevelSetSolver2Tests.
+    * Reinitialize
+    * NoReinitialize
 
-## UpwindLevelSetSolver2Tests.
-  ReinitializeSmall
-  Reinitialize
-  Extrapolate
+* UpwindLevelSetSolver2Tests.
+    * ReinitializeSmall
+    * Reinitialize
+    * Extrapolate
 
-## UpwindLevelSetSolver3Tests.
-  ReinitializeSmall
-  ExtrapolateSmall
+* UpwindLevelSetSolver3Tests.
+    * ReinitializeSmall
+    * ExtrapolateSmall
 
-## EnoLevelSetSolver2Tests.
-  ReinitializeSmall
-  Reinitialize
-  Extrapolate
-EnoLevelSetSolver3Tests.
-  ReinitializeSmall
-  ExtrapolateSmall
-LevelSetLiquidSolver2Tests.
-  Drop
-  DropHighRes
-  DropWithCollider
-  DropVariational
-  DropWithColliderVariational
-  ViscousDropVariational
-  DropWithoutGlobalComp
-  DropWithGlobalComp
-MarchingCubesTests.
-  SingleCube
-  FourCubes
-  Sphere
-ParticleSystemSolver2Tests.
-  Update
-ParticleSystemSolver3Tests.
-  PerfectBounce
-  HalfBounce
-  HalfBounceWithFriction
-  NoBounce
-  Update
-PciSphSolver2Tests.
-  SteadyState
-  WaterDrop
-PciSphSolver3Tests.
-  SteadyState
-  WaterDrop
-PhysicsAnimationTests.
-  SimpleMassSpringAnimation
-PicSolver2Tests.
-  Empty
-  SteadyState
-  DamBreaking
-  DamBreakingWithCollider
-PicSolver3Tests.
-  DamBreakingWithCollider
-PointHashGridSearcher2Tests.
-  Build
-PointHashGridSearcher3Tests.
-  Build
-PointParallelHashGridSearcher2Tests.
-  Build
-PointParallelHashGridSearcher3Tests.
-  Build
-SphStdKernel3Tests.
-  Operator
-SphSpikyKernel3Tests.
-  Derivatives
-SphSolver2Tests.
-  SteadyState
-  WaterDrop
-  WaterDropLargeDt
-SphSolver3Tests.
-  SteadyState
-  WaterDrop
-SphSystemData2Tests.
-  Interpolate
-  Gradient
-  Laplacian
-SphSystemData3Tests.
-  Interpolate
-  Gradient
-  Laplacian
-TriangleMesh3Tests.
-  PointsOnlyGeometries
-  PointsAndNormalGeometries
-  BasicIO
-TriangleMeshToSdfTests.
-  Cube
-  Bunny
-  Dragon
-VolumeParticleEmitter2Tests.
-  EmitContinuousNonOverlapping
-VolumeParticleEmitter3Tests.
-  EmitContinuousNonOverlapping
+* EnoLevelSetSolver2Tests.
+    * ReinitializeSmall
+    * Reinitialize
+    * Extrapolate
+
+* EnoLevelSetSolver3Tests.
+    * ReinitializeSmall
+    * ExtrapolateSmall
+
+* LevelSetLiquidSolver2Tests.
+    * Drop
+    * DropHighRes
+    * DropWithCollider
+    * DropVariational
+    * DropWithColliderVariational
+    * ViscousDropVariational
+    * DropWithoutGlobalComp
+    * DropWithGlobalComp
+
+* MarchingCubesTests.
+    * SingleCube
+    * FourCubes
+    * Sphere
+
+* ParticleSystemSolver2Tests.
+    * Update
+
+* ParticleSystemSolver3Tests.
+    * PerfectBounce
+    * HalfBounce
+    * HalfBounceWithFriction
+    * NoBounce
+    * Update
+
+* PciSphSolver2Tests.
+    * SteadyState
+    * WaterDrop
+
+* PciSphSolver3Tests.
+    * SteadyState
+    * WaterDrop
+
+* PhysicsAnimationTests.
+    * SimpleMassSpringAnimation
+
+* PicSolver2Tests.
+    * Empty
+    * SteadyState
+    * DamBreaking
+    * DamBreakingWithCollider
+
+* PicSolver3Tests.
+    * DamBreakingWithCollider
+
+* PointHashGridSearcher2Tests.
+    * Build
+
+* PointHashGridSearcher3Tests.
+    * Build
+
+* PointParallelHashGridSearcher2Tests.
+    * Build
+
+* PointParallelHashGridSearcher3Tests.
+    * Build
+
+* SphStdKernel3Tests.
+    * Operator
+
+* SphSpikyKernel3Tests.
+    * Derivatives
+
+* SphSolver2Tests.
+    * SteadyState
+    * WaterDrop
+    * WaterDropLargeDt
+
+* SphSolver3Tests.
+    * SteadyState
+    * WaterDrop
+
+* SphSystemData2Tests.
+    * Interpolate
+    * Gradient
+    * Laplacian
+
+* SphSystemData3Tests.
+    * Interpolate
+    * Gradient
+    * Laplacian
+
+* TriangleMesh3Tests.
+    * PointsOnlyGeometries
+    * PointsAndNormalGeometries
+    * BasicIO
+
+* TriangleMeshToSdfTests.
+    * Cube
+    * Bunny
+    * Dragon
+
+* VolumeParticleEmitter2Tests.
+    * EmitContinuousNonOverlapping
+
+* VolumeParticleEmitter3Tests.
+    * EmitContinuousNonOverlapping
