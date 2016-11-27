@@ -191,7 +191,7 @@ Below is the list of the tests and their expected results.
         Reinitializing constant field (should result the same constant field), before and after:
 
         ![ConstantBefore](https://github.com/doyubkim/fluid-engine-dev/raw/master/doc/img/manual_tests/FmmLevelSetSolver2/Reinitialize/constant0.png "ConstantBefore")
-        ![ConstantAfter](https://github.com/doyubkim/fluid-engine-dev/raw/master/doc/img/manual_tests/FmmLevelSetSolver2/Reinitialize/constant1.png "ConstantAfter")
+        ![ConstantAfter](https://github.com/doyubkim/fluid-engine-dev/raw/master/doc/img/manual_tests/FmmLevelSetSolver2/ReinitializeSmall/constant1.png "ConstantAfter")
 
         Reinitializing SDF (should result nearly the same SDF), before and after:
 
@@ -605,6 +605,13 @@ Below is the list of the tests and their expected results.
     * DropWithGlobalComp
 
         ![Data](https://github.com/doyubkim/fluid-engine-dev/raw/master/doc/img/manual_tests/LevelSetLiquidSolver2/DropWithGlobalComp/data.gif "Data")
+
+* LevelSetLiquidSolver3Tests.
+    * SubtleSloshing
+
+        The simulation should correctly generate sloshing animation even with subtle slope of the initial geometry.
+
+        ![Data](https://github.com/doyubkim/fluid-engine-dev/raw/master/doc/img/manual_tests/LevelSetLiquidSolver3/SubtleSloshing/data.gif "Data")
 
 * MarchingCubesTests.
     * SingleCube
