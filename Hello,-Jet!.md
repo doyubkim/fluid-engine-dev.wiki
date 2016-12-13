@@ -86,7 +86,7 @@ Below is the code that puts everything together into a single program.
 
 This code is a full fluid dynamics simulation using approximately 60k particles. The generated animation looks like below.
 
-![Minimal](img/tutorial/minimal.gif "Minimal")
+![Minimal](https://github.com/doyubkim/fluid-engine-dev/raw/master/doc/img/tutorial/minimal.gif "Minimal")
 
 We haven't talked about a collider, which is another key actor in fluid animations. To the code above, you can add the following lines to add a simple collider:
 
@@ -103,6 +103,6 @@ We haven't talked about a collider, which is another key actor in fluid animatio
 
 This will create an animaiton like below:
 
-![Minimal2](img/tutorial/minimal2.gif "Minimal2")
+![Minimal2](https://github.com/doyubkim/fluid-engine-dev/raw/master/doc/img/tutorial/minimal2.gif "Minimal2")
 
 That's it! This is the basics of creating a simulation using Jet. For more examples, check out `src/examples` for more sample codes.
