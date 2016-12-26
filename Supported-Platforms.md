@@ -7,6 +7,6 @@ CI tested (Travis CI and AppVeyor):
 - Windows 10 with Visual Studio 2015
 
 Manually tested:
-- macOS 10.12 with Xcode 8.0 (gcc)
+- macOS 10.12 with Xcode 8.0 (gcc and clang)
 - Ubuntu 16.04 (gcc)
 - SUSE Linux Enterprise Server 12 SP2 (gcc)
